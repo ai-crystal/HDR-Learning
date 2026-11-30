@@ -4,7 +4,7 @@
 
 从人眼的对比敏感度与动态范围讲起，覆盖 PQ/HLG 的数学、元数据与码流、色调映射、显示硬件与测量，再往后是 10 bit 链路上的编码传输、游戏与实时渲染、移动端与 Web、影院与广播，以及 SDR 与 HDR 的长期共存。
 
-共 12 章 · 224 页
+共 12 章 · 216 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/HDR-Learning/output/v3-hdr-tech.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

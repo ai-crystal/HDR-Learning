@@ -4,7 +4,7 @@
 
 从像素到眼睛的完整指南：SDR 的来历、亮度与色域、标准、硬件、接口、系统与实战。
 
-共 20 章 · 214 页
+共 20 章 · 212 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/HDR-Learning/output/v1-beginner.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
