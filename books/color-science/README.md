@@ -6,7 +6,7 @@
 
 共 12 章 · 214 页
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="../../output/v2-color-science.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/HDR-Learning/output/v2-color-science.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 

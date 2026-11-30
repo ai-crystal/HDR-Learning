@@ -19,4 +19,4 @@
 - **附录**
   - [附录 B　参考文献](/books/hdr-tech/appendix/appendix-b.md)
 
-<a href="output/v3-hdr-tech.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
+<a href="https://ai-crystal.github.io/HDR-Learning/output/v3-hdr-tech.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>

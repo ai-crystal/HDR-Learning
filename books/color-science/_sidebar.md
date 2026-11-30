@@ -19,4 +19,4 @@
 - **附录**
   - [附录 B　参考文献](/books/color-science/appendix/appendix-b.md)
 
-<a href="output/v2-color-science.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
+<a href="https://ai-crystal.github.io/HDR-Learning/output/v2-color-science.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
