@@ -4,7 +4,7 @@
 
 从三刺激值与标准观察者讲起，覆盖色度学、均匀色彩空间、色貌模型、色域与映射、HDR/WCG 编码，再往后是 RGB 空间的构造、色彩管理链路、色适应与观察者差异、映射算法实现与多原色显示。
 
-共 12 章 · 211 页
+共 12 章
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/HDR-Learning/output/v2-color-science.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
