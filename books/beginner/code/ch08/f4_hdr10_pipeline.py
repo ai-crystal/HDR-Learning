@@ -3,7 +3,7 @@
 
 画面（视频数据）与元数据两条支路，经接口一起送到显示端，在显示端汇合后做色调映射。
 """
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 import matplotlib.pyplot as plt

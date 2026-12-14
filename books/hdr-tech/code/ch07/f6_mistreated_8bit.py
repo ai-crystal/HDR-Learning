@@ -5,7 +5,7 @@
 可以看出暗部被整体抬高、亮部被整体压平，也就是常说的“发灰”。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

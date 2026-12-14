@@ -7,7 +7,7 @@
 (b) 电视与投影对 BT.2020 色域的覆盖，按 u'v' 色度面积计。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

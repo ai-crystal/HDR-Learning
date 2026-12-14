@@ -5,8 +5,8 @@
 数据：CIE 1931 2° 标准观察者（第 04 章 cie1931.py 提供色匹配函数）。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
-sys.path.insert(0, "E:/Study/HDR技术/book/code/ch04")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/beginner/code/ch04")
 import numpy as np
 from matplotlib.path import Path
 from matplotlib.patches import Patch

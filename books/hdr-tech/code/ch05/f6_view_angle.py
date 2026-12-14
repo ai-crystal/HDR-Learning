@@ -8,7 +8,7 @@
 两条模型都只刻画单调衰减的趋势与量级，具体数值取决于面板结构与光学膜。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

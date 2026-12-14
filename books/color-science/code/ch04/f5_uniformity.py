@@ -6,7 +6,7 @@
 右图统计每个色相方向上相邻两步在 a*b* 中的 ΔE*ab。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

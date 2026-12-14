@@ -6,7 +6,7 @@
 标签的上下位置逐个指定，避免相邻行互相压住。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("hdr-tech")

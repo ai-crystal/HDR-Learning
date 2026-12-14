@@ -7,7 +7,7 @@ BT.1886 的 gamma 2.2（白场 100 cd/m²）在暗部最陡，中高段迅速贴
 PQ 58% 与 HLG 75% 都落在 203 cd/m²，这是 BT.2408 把两条路线对齐的锚点。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

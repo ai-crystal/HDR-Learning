@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """图 8-1 游戏渲染到显示的完整链路，标出每一步的数值范围。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("hdr-tech")
 import numpy as np

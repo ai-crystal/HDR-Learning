@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 09 章 图 4：增益图在重建时的三条曲线（按 sRGB EOTF 与 203 nit 白点计算）。"""
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

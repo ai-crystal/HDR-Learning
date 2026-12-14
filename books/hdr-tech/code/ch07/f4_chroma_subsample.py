@@ -5,7 +5,7 @@
 再做 4:2:2 / 4:2:0 下采样和双线性上采样，看色度往亮度边缘外扩散了几像素。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

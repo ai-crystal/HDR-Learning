@@ -5,7 +5,7 @@
 不是它能算的亮度上限，超出区间仍然能算出数，只是数不可信。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

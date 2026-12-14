@@ -9,7 +9,7 @@
 基色用 BT.2020，矩阵由本册第 7 章的方法解出；模型参数是假设值，只用于示意趋势。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

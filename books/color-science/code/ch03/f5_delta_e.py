@@ -5,7 +5,7 @@ Lab 数值为人为设定的色样对（覆盖明度、彩度、色相不同组�
 三个色差全部按 CIE 公式计算（CIEDE2000 实现已用 Sharma 等 2005 的测试数据校验）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

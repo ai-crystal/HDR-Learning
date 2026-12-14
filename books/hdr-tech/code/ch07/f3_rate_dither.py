@@ -7,7 +7,7 @@
 用来说明 8 bit 抖动与 10 bit 在观感上的差距。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

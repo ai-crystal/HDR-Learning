@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """图 8-5 SDR 界面在 HDR 输出里的白点映射，以及文字边缘的混合方式。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("hdr-tech")
 import numpy as np

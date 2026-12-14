@@ -7,7 +7,7 @@ S_H 取色相角 275°（T 取小值）的最严情形；S_L 只与明度有关�
 数据全部按 CIEDE2000 的定义直接计算。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

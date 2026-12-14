@@ -6,7 +6,7 @@
     分别取 L_W = 400 / 1000 / 2000 cd/m²，并与 BT.1886（SDR，白场 100 cd/m²）对照。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

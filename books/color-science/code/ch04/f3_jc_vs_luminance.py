@@ -2,7 +2,7 @@
 """第 04 章 图 3：固定色度下，明度 J、彩度 C、色彩量 M 随相对亮度的变化，
 以及适应亮度 L_A 的影响。数值由 cam02.py 的 CIECAM02 正向模型计算。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

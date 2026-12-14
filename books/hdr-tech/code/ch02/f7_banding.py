@@ -6,7 +6,7 @@
 条带数就是码值数。下方的剖面图把同一段数据的亮度画出来，台阶高度一目了然。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

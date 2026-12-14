@@ -4,7 +4,7 @@
 画一张纵向流程图，说明 Windows 上开启 HDR 的完整步骤链，
 并在右侧给出每一步的注意事项，底部给出务实建议。
 """
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch

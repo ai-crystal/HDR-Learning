@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 04 章 图 4：CIE 1931 马蹄形色度图（光谱轨迹、白点、普朗克轨迹、标色点）。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import matplotlib.path as mpath

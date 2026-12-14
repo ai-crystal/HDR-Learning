@@ -6,7 +6,7 @@
 拉回 PQ 曲线，再按 21 级灰阶统计 ΔE_ITP。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

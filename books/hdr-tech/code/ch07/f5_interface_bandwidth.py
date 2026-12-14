@@ -6,7 +6,7 @@
 DisplayPort 2.0 UHBR20 的 77.4 Gbps 有效带宽、HDMI 2.0 的 18 Gbps。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

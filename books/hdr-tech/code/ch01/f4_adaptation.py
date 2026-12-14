@@ -8,7 +8,7 @@
 (b) 明适应按两个指数项叠加：快相约 0.3 s，慢相约 10 s，纵轴为相对稳态阈值的倍数。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

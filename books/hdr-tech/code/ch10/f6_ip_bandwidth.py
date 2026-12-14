@@ -6,7 +6,7 @@
 参考线是 10GbE、25GbE、100GbE 端口的可用带宽（按 0.95 折算）。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

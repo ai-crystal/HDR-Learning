@@ -6,7 +6,7 @@
 (b) 逐通道裁剪造成的色相偏移随色相角的变化（与等色相/膝形的零偏移对比）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

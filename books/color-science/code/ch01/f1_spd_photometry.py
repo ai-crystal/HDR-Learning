@@ -8,7 +8,7 @@
 暗视觉数据取 CIE 1951 的 10 nm 表格值（380–700 nm，507 nm 处峰值为 1）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

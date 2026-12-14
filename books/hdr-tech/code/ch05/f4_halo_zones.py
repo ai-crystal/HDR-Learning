@@ -11,7 +11,7 @@
   光晕宽度 = 从高光边缘到显示亮度回落到背景 1.1 倍处的距离。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

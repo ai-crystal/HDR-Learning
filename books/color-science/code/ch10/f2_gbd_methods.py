@@ -6,7 +6,7 @@
 (b) 把 sRGB 色域切成 9 层等亮度切片，叠出边界族与尖点轨迹。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

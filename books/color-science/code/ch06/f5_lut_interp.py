@@ -5,7 +5,7 @@
 右图：同一个非线性"显示器模型"下，三线性与四面体插值的误差随网格密度的变化。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

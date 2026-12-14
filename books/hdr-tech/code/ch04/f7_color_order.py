@@ -7,7 +7,7 @@
 两种结果都换到 Rec.2020 线性、再算 CIELAB 的色相角 h_ab 与彩度 C*_ab。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

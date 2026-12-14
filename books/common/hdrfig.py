@@ -3,7 +3,7 @@
 所有章节的绘图脚本都应 import 本模块，以保证全书图示风格一致。
 
 用法：
-    import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+    import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
     import hdrfig as H
     fig, ax = H.plt.subplots(figsize=(7.2, 4))
     ...
@@ -54,12 +54,12 @@ LGRAY = "#d5dbe2"
 DARK = "#12233b"
 PALETTE = [NAVY, ORANGE, TEAL, RED, PURPLE, GREEN, BLUE, GOLD, GRAY]
 
-OUTROOT = "E:/Study/HDR技术/books/beginner/images"
+OUTROOT = "E:/Study/算法软件技术系列/HDR技术/books/beginner/images"
 
 def set_book(name):
     """切换当前册的图片输出目录。"""
     global OUTROOT
-    OUTROOT = f"E:/Study/HDR技术/books/{name}/images"
+    OUTROOT = f"E:/Study/算法软件技术系列/HDR技术/books/{name}/images"
 
 
 def outdir(ch):

@@ -4,7 +4,7 @@
 左侧是链路节点，右侧是每一段真正发生的事：位深、色度、容器、带宽。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("hdr-tech")
 

@@ -7,7 +7,7 @@
 BT.2100（HLG）、ARRI LogC3（SUP 3.x，EI 800）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """f4_ycbcr：RGB → YCbCr 分离示意（Y / Cb / Cr 三通道图像化）。"""
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import numpy as np
 import matplotlib.colors as mcolors

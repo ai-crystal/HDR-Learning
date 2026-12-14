@@ -7,7 +7,7 @@
     对应影院高增益幕与 3D 金属幕）。曲线按轴上亮度归一化。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

@@ -10,7 +10,7 @@ EETF 单通道形式（PQ 码值域 0..1）：
     E1 < KS 时 E3 = E1（黑位到拐点不做处理）
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

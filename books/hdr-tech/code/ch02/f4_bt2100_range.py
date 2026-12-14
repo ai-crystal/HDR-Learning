@@ -7,7 +7,7 @@ BT.2100 的黑电平 64（10 bit）与白电平 940 即来自这里，PQ 与 HLG
 都映射到这段 877 级的区间上，因此 203 cd/m² 的参考白落在码值 573 与 721。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

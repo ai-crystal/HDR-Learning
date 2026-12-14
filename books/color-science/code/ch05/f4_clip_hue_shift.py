@@ -6,7 +6,7 @@
 右图：逐通道裁剪在 12 个色相方向上造成的色相偏移（取超出边界 20% 的颜色）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

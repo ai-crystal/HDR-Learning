@@ -7,7 +7,7 @@
   幂次肩部与 BT.2390 EETF 天然在 400 nit 处取 1，其余三条按白点归一化。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

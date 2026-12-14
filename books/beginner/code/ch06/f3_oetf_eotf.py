@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """图 06-3：OETF 打包 → 传输 → EOTF 解包 的采集-显示链路。"""
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import numpy as np
 import matplotlib.pyplot as plt

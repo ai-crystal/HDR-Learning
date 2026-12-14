@@ -5,8 +5,8 @@
 右：以 sRGB 为 1.0 的相对倍数。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
-sys.path.insert(0, "E:/Study/HDR技术/book/code/ch04")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/beginner/code/ch04")
 import numpy as np
 import hdrfig as H
 import cie1931 as C

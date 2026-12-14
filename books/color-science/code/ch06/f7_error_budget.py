@@ -5,7 +5,7 @@
 比较 YCbCr 与 ICtCp 两种编码。左图为总色差，右图为其中落在亮度轴上的那部分。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

@@ -6,7 +6,7 @@
     输出比值 = f(2L) / f(L)，s = 1 时等于 2，s = 0.5 时约等于 1.41，s = 0 时等于 1。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

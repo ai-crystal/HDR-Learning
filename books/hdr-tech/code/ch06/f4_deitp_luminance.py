@@ -7,7 +7,7 @@ BT.2124 的 ΔE_ITP 定义在 ICtCp 上，只考虑亮度分量时
 但同样的码值差换算成绝对亮度差和相对亮度差，两者都随亮度剧烈变化。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

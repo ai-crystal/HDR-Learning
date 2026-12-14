@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """图 9-2　四组 CAT 矩阵的光谱选择性：长波行响应曲线与 450 nm 处的通道响应。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

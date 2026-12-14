@@ -5,7 +5,7 @@
 u'v' 由 xy 经标准公式换算；面积用鞋带公式对三角形计算。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

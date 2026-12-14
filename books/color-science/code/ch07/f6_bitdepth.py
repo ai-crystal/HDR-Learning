@@ -6,7 +6,7 @@
 线性编码按 0 到 100 尼特满量程计；PQ 按 0 到 10000 尼特绝对量程计。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

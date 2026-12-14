@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """第 18 章 图 1：HDR 内容链路图（内容 → 编解码 → 播放器 → 显示）。"""
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch

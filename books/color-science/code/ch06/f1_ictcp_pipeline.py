@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 06 章 图 1：ICtCp 的编码流程（BT.2100），横向流水线框图。"""
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

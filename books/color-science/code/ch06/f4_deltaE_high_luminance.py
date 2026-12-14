@@ -5,7 +5,7 @@
 右图：CIEDE2000 的明度权重函数 S_L 随 L* 的增长，L* > 100 处超出其拟合数据范围。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """图 8-3 自动曝光的适应曲线：引擎的一阶近似与人眼真实的时间尺度。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("hdr-tech")
 import numpy as np

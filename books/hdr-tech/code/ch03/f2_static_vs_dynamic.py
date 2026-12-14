@@ -7,7 +7,7 @@ MaxCLL / MaxFALL 按 CTA-861.3 的定义在整段序列上取极值；
 动态元数据按逐帧滑动窗口峰值生成，仅用于说明"逐帧跟随"的行为。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

@@ -5,7 +5,7 @@
 母版、码流、变换环节、终端。右侧一列文字说明参数写在哪、覆盖范围、能否复核。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle

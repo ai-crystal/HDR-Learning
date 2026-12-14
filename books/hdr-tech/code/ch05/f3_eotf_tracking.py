@@ -9,7 +9,7 @@
   C. 经 3D LUT 校正后残留 ±3% 的平滑亮度误差（校正残差模型，非实测数据）。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

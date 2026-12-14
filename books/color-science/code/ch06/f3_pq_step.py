@@ -5,7 +5,7 @@ PQ 码值 k/N 与 (k+1)/N 解码后得到两个绝对亮度，二者之差即该
 同时给出对应的 ΔE_ITP（中性灰，I 轴差值乘 720）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

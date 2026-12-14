@@ -7,7 +7,7 @@
 右：取 Lw = 1000 cd/m²、CR_native = 10^6、s = 1% 的具体算例。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

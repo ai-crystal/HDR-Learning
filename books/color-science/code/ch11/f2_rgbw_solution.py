@@ -8,7 +8,7 @@
 数值按 Display P3 基色 + D65 白点计算，RGB→XYZ 矩阵由基色坐标解出。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

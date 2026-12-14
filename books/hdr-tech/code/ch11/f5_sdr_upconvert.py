@@ -7,7 +7,7 @@ SDR 按 BT.1886 解码（白场 100 cd/m2），整体放大 10 倍到 1000 nit �
 放大倍数与峰值只取 1000 nit 一种，用于比较位深带来的差别。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

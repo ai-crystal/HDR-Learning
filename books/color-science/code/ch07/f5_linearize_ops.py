@@ -6,7 +6,7 @@
 (c) 三对灰按 50% 混合，正确亮度与 gamma 域平均后显示的亮度
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

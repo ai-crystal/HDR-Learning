@@ -8,7 +8,7 @@
 
 这样归一化后，"45° 直线"就代表"照搬不压缩"，各条曲线谁贴得近、谁压得狠一目了然。
 """
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import numpy as np
 

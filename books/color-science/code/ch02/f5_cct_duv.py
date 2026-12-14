@@ -8,7 +8,7 @@
     2856 K 到 7000 K 之间误差在 3 K 以内，10000 K 处偏 126 K，20000 K 处偏 2900 K。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

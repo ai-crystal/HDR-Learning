@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 10 章 图 1：色域映射的三个层次（描述、判定、决策）与各层的数据结构。"""
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

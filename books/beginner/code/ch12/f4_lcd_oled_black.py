@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """第12章 f4：LCD vs OLED 黑位 / 对比度对比（条形 + 暗场画面模拟）。"""
-import sys; sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
+import sys; sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 import numpy as np
 import matplotlib.pyplot as plt

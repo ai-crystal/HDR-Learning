@@ -7,7 +7,7 @@
 的包络而不是逐点采样的锯齿。PQ 一侧保持理想值，误差只来自 HLG 的量化。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 H.set_book("hdr-tech")

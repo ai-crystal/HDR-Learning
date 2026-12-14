@@ -6,8 +6,8 @@
 右下：饱和度渐变条 —— 同一串码值，P3 那一行明显更艳。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/book/code/common")
-sys.path.insert(0, "E:/Study/HDR技术/book/code/ch04")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/beginner/code/ch04")
 import numpy as np
 from matplotlib.path import Path
 from matplotlib.patches import Rectangle

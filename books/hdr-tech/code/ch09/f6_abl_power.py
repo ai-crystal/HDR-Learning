@@ -6,7 +6,7 @@
 两个端点取值参照公开评测的常见量级，不是任何一台具体机型的数据。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

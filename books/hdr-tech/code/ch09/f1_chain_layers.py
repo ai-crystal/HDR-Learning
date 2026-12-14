@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 09 章 图 1：移动端 HDR 链路的分层示意（采集 / 文件 / 平台 / 显示）。"""
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch

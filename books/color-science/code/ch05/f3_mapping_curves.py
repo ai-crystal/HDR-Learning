@@ -5,7 +5,7 @@
 膝点 C_k = 0.8 C_l = 80。斜率为数值微分（中心差分）。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 
 H.set_book("color-science")

@@ -6,7 +6,7 @@
 下：同一映射的导数 dE3/dE1。拐点处导数连续（值为 1），终点处为 0，即整条曲线 C1 连续。
 """
 import sys
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import numpy as np
 import hdrfig as H
 

@@ -6,7 +6,7 @@
 面积为鞋带公式，覆盖率以 BT.2020 三角形为分母、用多边形裁剪求交后计算。
 """
 import sys, os
-sys.path.insert(0, "E:/Study/HDR技术/books/common")
+sys.path.insert(0, "E:/Study/算法软件技术系列/HDR技术/books/common")
 import hdrfig as H
 H.set_book("color-science")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
